@@ -2,7 +2,7 @@
 
 Researcher in artificial intelligence, MSc at the University of Amsterdam. What draws me most is the reasoning behind the models: the statistical phenomena they rest on and the mathematics of why, and when, they converge.
 
-**Research:** embodied AI · computer vision · language models · knowledge graphs · AI and society
+**Research:** computer vision · embodied AI · language models · agentic AI · knowledge graphs · AI and society
 
 **Also:** web development · business
 
