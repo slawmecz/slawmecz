@@ -6,4 +6,4 @@ Researcher in artificial intelligence, MSc at the University of Amsterdam. What 
 
 **Also:** web development · business
 
-Research, projects and contact: **[slawek.page](https://slawek.page)**
+Research, projects and contact: **[slawek.page](https://slawek.page)** · [slaw.mecz@gmail.com](mailto:slaw.mecz@gmail.com)
